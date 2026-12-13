@@ -1,24 +1,21 @@
 # hey, i'm Kartheek.
 
-I build numerical code in C++ and experiment with MLIR. I like the part where a better algorithm meets a better memory layout, and the profiler gets less depressing.
+I'm into compilers, numerical computing, and figuring out why code that looks cheap on paper gets expensive on a machine.
 
-Currently digging into compiler transformations, data locality, and how much intermediate data a pipeline really needs to keep around.
+Memory movement keeps pulling me down the rabbit hole: what gets copied, what stays live, and what a compiler could avoid materializing in the first place.
 
-### worth a look
+### currently poking at
 
-**[Fast-DQLCT](https://github.com/kartheek0107/Fast-DQLCT)** · C++23 / numerical computing  
-Quaternion signal processing with a Bluestein-based **O(N log N)** transform, a custom radix-2 FFT, precomputed chirps, and reusable per-thread scratch buffers. Numerical tests compare the fast path against a direct Hamilton-sum reference, including non-power-of-two inputs.
+- MLIR and representing DSP pipelines in compiler IR.
+- Fast signal transforms, data layout, and reusable working memory in C++.
+- The hardware-facing bits: device models, drivers, and how to test them.
 
-**[auvio](https://github.com/kartheek0107/auvio)** · C++ / MLIR / work in progress  
-An audio dialect with a rewrite pass lowering `audio.gain` to `arith` operations and FileCheck coverage. Early days: the broader goal is to bring DSP pipelines into compiler IR and reason about their memory costs.
+### how i work
 
-**[dvf](https://github.com/kartheek0107/dvf)** · Go / C / QEMU  
-Driver-validation infrastructure with custom device models, guest-side tests, and VM orchestration. The hardware-facing side of my systems work.
+I like starting with the math and a small reference implementation, then checking the optimized version against it. I keep notes on memory use and timing, including what a measurement doesn't prove yet. Rebuilding a piece myself helps me understand where the abstraction leaks.
 
----
+Mostly **C++**, **MLIR**, **Python**, and **Linux**. Open to compiler / performance engineering internships.
 
-`C++` · `MLIR` · `OpenMP` · `Python` · `Linux`
-
-Open to compiler / performance engineering internships.
+[code](https://github.com/kartheek0107/Fast-DQLCT) · [compiler experiments](https://github.com/kartheek0107/auvio) · [hardware tooling](https://github.com/kartheek0107/dvf)
 
 [Email](mailto:kartheekbudime@gmail.com) · [LinkedIn](https://linkedin.com/in/kartheek-budime)
