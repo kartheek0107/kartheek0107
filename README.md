@@ -1,21 +1,11 @@
 # hey, i'm Kartheek.
 
-I'm into compilers, numerical computing, and figuring out why code that looks cheap on paper gets expensive on a machine.
+CS wasn't love at first sight. Getting to build the things I wished existed changed that. Once I realized how much I could experiment with, it became a lot harder to leave things alone.
 
-Memory movement keeps pulling me down the rabbit hole: what gets copied, what stays live, and what a compiler could avoid materializing in the first place.
+I work on problems that bother me enough to do something about them. Usually that takes me toward systems, compilers, and making software feel fast without giving up control over what my machine is doing. I like knowing what's happening underneath, especially when an abstraction starts getting in the way.
 
-### currently poking at
+I have opinions about the details. I'll rethink an approach, pull things apart, and keep iterating until I'd want to use the result myself. Getting it to run is usually where the interesting work starts. Sometimes a small annoyance turns into the part of a project I spend the most time on.
 
-- MLIR and representing DSP pipelines in compiler IR.
-- Fast signal transforms, data layout, and reusable working memory in C++.
-- The hardware-facing bits: device models, drivers, and how to test them.
+A lot of my learning comes from following those questions further than I originally intended. Building something gives me a reason to understand it properly.
 
-### how i work
-
-I like starting with the math and a small reference implementation, then checking the optimized version against it. I keep notes on memory use and timing, including what a measurement doesn't prove yet. Rebuilding a piece myself helps me understand where the abstraction leaks.
-
-Mostly **C++**, **MLIR**, **Python**, and **Linux**. Open to compiler / performance engineering internships.
-
-[code](https://github.com/kartheek0107/Fast-DQLCT) · [compiler experiments](https://github.com/kartheek0107/auvio) · [hardware tooling](https://github.com/kartheek0107/dvf)
-
-[Email](mailto:kartheekbudime@gmail.com) · [LinkedIn](https://linkedin.com/in/kartheek-budime)
+I mostly write C++ and am currently exploring LLVM and MLIR. I'm drawn to compiler optimizations, code generation, and the runtime decisions that shape how software performs. Linux is where I feel at home.
